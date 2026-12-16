@@ -14,7 +14,7 @@ I build systems where machine learning meets physical hardware and hard constrai
 
 | Project | Domain | Architecture & Stack |
 | :--- | :--- | :--- |
-| **[VeriScan](https://github.com/Fahimjamal07/VeriScan)** | Edge ML / Hardware | Handheld 18-channel multispectral spectrometer (`ESP32`, `AS7343`, `Flutter BLE`, `FastAPI`, `Scikit-Learn`). Authenticates pharmaceutical pills; advancing TRL 3 → TRL 4 for NETRA certification. **1st Prize, FIESTAA'26.** |
+| **[VeriScan](https://github.com/A-J-Jovia/VeriScan)** | Edge ML / Hardware | Handheld 18-channel multispectral spectrometer (`ESP32`, `AS7343`, `Flutter BLE`, `FastAPI`, `Scikit-Learn`). Authenticates pharmaceutical pills; advancing TRL 3 → TRL 4 for NETRA certification. **1st Prize, FIESTAA'26.** |
 | **[TERRA-X](https://github.com/Fahimjamal07/TERRA-X)** | Robotics / IoT | Autonomous 4WD tracked agricultural rover (`ESP32`, `RS485 12V NPK sensor`, `BN-880 GPS`, 3D-printed rack-and-pinion actuator, `ROS 2 Humble`, `FastAPI`, `Streamlit`) for spatial soil heatmaps. |
 | **[TRAX (TTC-AI)](https://github.com/Fahimjamal07/TRAX)** | Operations Research | Multi-track train traffic control and conflict-resolution engine (`Python`, `FastAPI`, `Google OR-Tools CP-SAT`, `SQLite`, `React`). |
 | **[InsightDoc](https://github.com/Fahimjamal07/InsightDoc)** | Computer Vision | `YOLOv8n` document layout and table detection pipeline trained on augmented document datasets. |
